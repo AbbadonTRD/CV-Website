@@ -372,7 +372,7 @@ const projects = [
     ],
     image: jobit,
     source_code_link:
-      "https://relaxed-zabaione-5aeb99.netlify.app/",
+      "https://github.com/AbbadonTRD/TImeline-Swisscom",
   },
   {
     name: "NEX DAY EVENT",
