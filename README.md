@@ -1,41 +1,61 @@
-# Swisscom Website Three.js Project 
+<a href="https://tiago-carvalho.ch"><img src=".github/assets/banner.webp" alt="tiago-carvalho.ch, my professional portfolio" width="100%"></a>
 
-A modern, responsive website for Linkedin built with Three.js.
+<p align="center">
+  <a href="https://tiago-carvalho.ch"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="#screenshots">Screenshots</a> &nbsp;·&nbsp;
+  <a href="#run-it-locally">Run it locally</a>
+</p>
 
-## Table of Contents
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Getting Started](#getting-started)
-- [Screenshots](#screenshots)
+<br>
 
-## Features
-- **Blazing Fast Performance**: Leveraging Next.js's server-side rendering and static site generation for lightning-quick load times.
-- **Responsive Design**: Seamlessly adapts to all screen sizes, from mobile to desktop.
-- **Interactive UI**: Smooth animations and transitions powered by Framer Motion.
+My professional portfolio. It is the page I send with job applications: what I do as a Digital Business Developer apprentice at Swisscom, the teams I have worked in, the projects I have shipped and what colleagues say about working with me.
 
-## Tech Stack
-- **Three.js 15**: The latest version of the React framework for production.
-- **React**: For building dynamic and interactive user interface components.
-- **Tailwind CSS**: Utility-first CSS framework for rapid UI development.
-- **TypeScript**: For type-safe code and enhanced developer experience.
-- **Hostinger**: For deployment and hosting.
+The hero is a 3D scene of my desk, built with Three.js, that loads while the rest of the page fades in.
 
-## Getting Started
-1. Clone the repository.
-2. Install dependencies: `npm install`.
-3. Run the development server: `npm run dev`.
-4. Open [http://localhost:3000](http://localhost:3000) in your browser.
+<br>
 
-## 📸 Screenshots
+## Screenshots
 
-<img width="2504" height="1344" alt="grafik" src="https://github.com/user-attachments/assets/19a9fb95-4a81-4bf9-af9e-86d7dd163007" />
+<img src=".github/assets/screens.webp" alt="The portfolio on a desktop browser and on a phone" width="100%">
 
+<br>
 
+## What is inside
 
-## Contributing
-Contributions are welcome! Please see our [Contributing Guidelines](CONTRIBUTING.md) for more details.
+| Section | What it shows |
+| --- | --- |
+| Hero | Introduction and the 3D desk scene |
+| Overview | Data analysis, AI integrations, workflow optimisation and marketing |
+| Work experience | Teams and roles at Swisscom, from Redefine Work to Deep Security |
+| Tech | The tools I use, as 3D balls |
+| Projects | Selected projects with links to their repositories |
+| Testimonials | What colleagues and trainers say |
+| Contact | A contact form next to a 3D globe |
 
+<br>
 
----
+## Built with
 
-Built with ❤️
+<table>
+  <tr><td><sub>FRAMEWORK</sub></td><td>React 18, Vite</td></tr>
+  <tr><td><sub>3D</sub></td><td>Three.js, React Three Fiber, Drei</td></tr>
+  <tr><td><sub>UI</sub></td><td>Tailwind CSS, Framer Motion</td></tr>
+  <tr><td><sub>CONTACT</sub></td><td>EmailJS</td></tr>
+</table>
+
+<br>
+
+## Run it locally
+
+```bash
+git clone https://github.com/AbbadonTRD/CV-Website.git
+cd CV-Website
+npm ci
+npm run dev
+```
+
+Then open `http://localhost:5173`.
+
+<br>
+
+<sub>Designed and built by <a href="https://github.com/AbbadonTRD">Tiago Cevallos</a> in Switzerland. My personal portfolio is at <a href="https://tiago-cevallos.de">tiago-cevallos.de</a>.</sub>
