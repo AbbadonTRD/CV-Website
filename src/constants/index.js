@@ -24,6 +24,9 @@ import {
   tripguide,
   threejs,
   ltm,
+  jfp1,
+  viebook,
+  duneify,
 } from "../assets";
 
 export const navLinks = [
@@ -201,16 +204,79 @@ const testimonials = [
 
 const projects = [
   {
-    name: "Tiago  Portfolio",
+    name: "JFP-1",
     description:
-      "My personal portfolio showcasing my work and projects, built with React and Tailwind CSS.",
+      "A pocket music player for my Jellyfin server: ESP32-S3, touch wheel, microSD and offline playback. I'm designing it from the case to the firmware.",
+    tags: [
+      {
+        name: "esp32",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "hardware",
+        color: "green-text-gradient",
+      },
+      {
+        name: "3d-printing",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: jfp1,
+    source_code_link: "https://github.com/AbbadonTRD/JFP-1",
+  },
+  {
+    name: "viebBook for Windows",
+    description:
+      "A fast Windows reader for beook school books with study sets, an AI study helper and phone sync. Updates itself.",
+    tags: [
+      {
+        name: "windows",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "ai",
+        color: "green-text-gradient",
+      },
+      {
+        name: "sync",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: viebook,
+    source_code_link: "https://github.com/AbbadonTRD/vieBook-Updater-W11",
+  },
+  {
+    name: "Duneify",
+    description:
+      "My home-lab front door: a hidden landing page with a CRT look and an animated mascot, leading to my self-hosted services.",
     tags: [
       {
         name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "gsap",
+        color: "green-text-gradient",
+      },
+      {
+        name: "homelab",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: duneify,
+    source_code_link: "https://github.com/AbbadonTRD/DuneifyHP",
+  },
+  {
+    name: "Tiago Portfolio",
+    description:
+      "My personal portfolio showcasing my work and projects, built with Next.js, Three.js and Tailwind CSS.",
+    tags: [
+      {
+        name: "nextjs",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "threejs",
         color: "green-text-gradient",
       },
       {
@@ -311,18 +377,18 @@ const projects = [
   {
     name: "NEX DAY EVENT",
     description:
-      "Organizing a EDB Specific Exercise for the next Swisscom NEXDAY event, bringing together teams and fostering collaboration.", 
+      "Organizing a EDB Specific Exercise for the next Swisscom NEXDAY event, bringing together teams and fostering collaboration.",
     tags: [
       {
-        name: "splunk",
+        name: "swisscom",
         color: "blue-text-gradient",
       },
       {
-        name: "reporting",
+        name: "event",
         color: "green-text-gradient",
       },
       {
-        name: "python",
+        name: "teamwork",
         color: "pink-text-gradient",
       },
     ],
