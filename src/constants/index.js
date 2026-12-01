@@ -372,7 +372,7 @@ const projects = [
     ],
     image: jobit,
     source_code_link:
-      "https://github.com/AbbadonTRD/TImeline-Swisscom",
+      "https://abbadontrd.github.io/TImeline-Swisscom/",
   },
   {
     name: "NEX DAY EVENT",
