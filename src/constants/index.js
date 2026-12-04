@@ -121,7 +121,7 @@ const experiences = [
    iconBg: "#E6DEDD",
    date: "August 2026 - February 2027",
    points: [
-    "In the B2B CISO Office, I worked on SHIELD, Swisscom's security reporting initiative, building an early prototype and helping shape how security posture is captured and reported.",
+    "In GSE-B2B, I worked on SHIELD, Swisscom's security reporting initiative, building an early prototype and helping shape how security posture is captured and reported.",
     "I supported customer interviews with partners, banks and CIOs, tracked how they engaged with the prototype and what their data and behaviour revealed, and folded their feedback into the next iteration.",
     "I drafted a white-label briefing around a third-party security topic and ran interviews on how Swisscom handled it, turning the responses into clearer internal guidance.",
     "Alongside the project I began deepening my own security foundations and am considering the CompTIA Security+ certification.",
