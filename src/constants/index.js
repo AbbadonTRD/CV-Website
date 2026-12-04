@@ -27,6 +27,8 @@ import {
   jfp1,
   viebook,
   duneify,
+  linkedin,
+  external,
 } from "../assets";
 
 export const navLinks = [
@@ -262,14 +264,14 @@ const projects = [
   {
     name: "Duneify",
     description:
-      "My home-lab front door: a hidden landing page with a CRT look and an animated mascot, leading to my self-hosted services.",
+      "Redesigning my home-lab landing page from scratch. The first version had a CRT look and an animated mascot, but I want something better.",
     tags: [
       {
         name: "react",
         color: "blue-text-gradient",
       },
       {
-        name: "gsap",
+        name: "redesign",
         color: "green-text-gradient",
       },
       {
@@ -300,6 +302,7 @@ const projects = [
     ],
     image: carrent,
     source_code_link: "https://tiago-cevallos.de/",
+    link_icon: external,
   },
   {
     name: "Hackathon for Students",
@@ -321,6 +324,7 @@ const projects = [
     ],
     image: jobit,
     source_code_link: "https://www.linkedin.com/feed/update/urn:li:activity:7237071589920419840/",
+    link_icon: linkedin,
   },
   {
     name: "Splunk Reporting Script", 
@@ -343,6 +347,7 @@ const projects = [
     image: jobit,
     source_code_link:
       "https://www.splunk.com/",
+    link_icon: external,
   },
   {
     name: "Unity Game Coding Workshop",
@@ -365,6 +370,7 @@ const projects = [
     image: jobit,
     source_code_link:
       "https://unity.com/de/developer-tools",
+    link_icon: external,
   },
   {
     name: "Swisscom Timeline",
@@ -409,6 +415,7 @@ const projects = [
     image: jobit,
     source_code_link:
       "https://www.swisscom.ch/de/about/karriere/getit/berufslehre-bei-swisscom/swisscom-nex-days.html",
+    link_icon: external,
   },
 ];
 

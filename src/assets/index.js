@@ -33,6 +33,8 @@ import tripguide from "./tripguide.png";
 import jfp1 from "./jfp1.webp";
 import viebook from "./viebook.webp";
 import duneify from "./duneify.webp";
+import linkedin from "./linkedin.svg";
+import external from "./external.svg";
 
 export {
   logo,
@@ -67,4 +69,6 @@ export {
   jfp1,
   viebook,
   duneify,
+  linkedin,
+  external,
 };
