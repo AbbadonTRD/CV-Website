@@ -136,6 +136,7 @@ const experiences = [
    points: [
     "We are on a mission to rethink how work happens inside a large company, I contribute in turning ideas into real improvements and figuring out better ways for teams to work together.",
     "So basically making big corp stuff feel a little less big company. Ergo helping Swisscom shape smarter, simpler digital ways to get things done.",
+    "Being this close to how the company actually runs, I had to sign an NDA, so the specifics stay internal.",
    ],
   },
   {
