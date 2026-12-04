@@ -107,11 +107,24 @@ const experiences = [
    company_name: "Swisscom",
    icon: meta,
    iconBg: "#E6DEDD",
-   date: "August 2026 - February 2026",
+   date: "February 2027 - July 2027",
    points: [
     "I'm actively searching for my next project—this is your chance to collaborate with me on AI, website development, or marketing initiatives.",
     "Whether you need expertise in AI solutions, full-stack web development, or digital marketing strategies, I'm ready to bring my skills to your team and drive results.",
     "Let's connect and explore how we can achieve outstanding outcomes together.",
+   ],
+  },
+  {
+   title: "Security Process & Solutions Engineer",
+   company_name: "Swisscom",
+   icon: meta,
+   iconBg: "#E6DEDD",
+   date: "August 2026 - February 2027",
+   points: [
+    "In the B2B CISO Office, I worked on SHIELD, Swisscom's security reporting initiative, building an early prototype and helping shape how security posture is captured and reported.",
+    "I supported customer interviews with partners, banks and CIOs, tracked how they engaged with the prototype and what their data and behaviour revealed, and folded their feedback into the next iteration.",
+    "I drafted a white-label briefing around a third-party security topic and ran interviews on how Swisscom handled it, turning the responses into clearer internal guidance.",
+    "Alongside the project I began deepening my own security foundations and am considering the CompTIA Security+ certification.",
    ],
   },
   {
