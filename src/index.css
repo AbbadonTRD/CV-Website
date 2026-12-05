@@ -114,6 +114,13 @@
   -webkit-text-fill-color: transparent;
 }
 
+@media (max-width: 768px) {
+  .vertical-timeline-element {
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+}
+
 /* canvas- styles */
 .canvas-loader {
   font-size: 10px;
