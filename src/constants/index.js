@@ -112,7 +112,7 @@ const experiences = [
    date: "February 2027 - July 2027",
    points: [
     "I'm actively searching for my next project—this is your chance to collaborate with me on AI, website development, or marketing initiatives.",
-    "Whether you need expertise in AI solutions, full-stack web development, or digital marketing strategies, I'm ready to bring my skills to your team and drive results.",
+    "Whether you need expertise in AI solutions, web development, or digital marketing strategies, I'm ready to bring my skills to your team and drive results.",
     "Let's connect and explore how we can achieve outstanding outcomes together.",
    ],
   },
