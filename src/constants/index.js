@@ -13,7 +13,7 @@ import {
   nodejs,
   mongodb,
   git,
-  figma,
+  blender,
   docker,
   meta,
   starbucks,
@@ -22,7 +22,7 @@ import {
   carrent,
   jobit,
   tripguide,
-  threejs,
+  python,
   ltm,
   jfp1,
   viebook,
@@ -93,13 +93,13 @@ const technologies = [
   },
 
   {
-    name: "Three JS",
-    icon: threejs,
+    name: "Python",
+    icon: python,
   },
 
   {
-    name: "figma",
-    icon: figma,
+    name: "Blender",
+    icon: blender,
   },
 ];
 
