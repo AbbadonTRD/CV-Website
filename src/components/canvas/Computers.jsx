@@ -21,8 +21,8 @@ const Computers = ({ isMobile }) => {
       <pointLight intensity={1} />
       <primitive
         object={computer.scene}
-        scale={isMobile ? 0.55 : 0.75}
-        position={isMobile ? [-0.5, -2.6, -1.2] : [0, -3.25, -1.5]}
+        scale={isMobile ? 0.45 : 0.75}
+        position={isMobile ? [-1.5, -2.5, -0.8] : [0, -3.25, -1.5]}
         rotation={[-0.01, -0.2, -0.1]}
       />
     </mesh>
@@ -58,7 +58,7 @@ const ComputersCanvas = () => {
       frameloop='demand'
       shadows
       dpr={isMobile ? [1, 1.5] : [1, 2]}
-      camera={{ position: isMobile ? [20, 3, 5] : [20, 3, 5], fov: isMobile ? 30 : 25 }}
+      camera={{ position: isMobile ? [20, 3, 5] : [20, 3, 5], fov: isMobile ? 35 : 25 }}
       gl={{ preserveDrawingBuffer: true }}
     >
       <Suspense fallback={<CanvasLoader />}>
