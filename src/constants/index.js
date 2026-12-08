@@ -373,6 +373,28 @@ const projects = [
     link_icon: external,
   },
   {
+    name: "Swisscom Treue-Paket",
+    description:
+      "Prototype and thinking agenda for UK 368: a loyalty package for long-standing Swisscom customers with clickable prototype, usability testing and real test results.",
+    tags: [
+      {
+        name: "Swisscom",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "Prototype",
+        color: "green-text-gradient",
+      },
+      {
+        name: "HTML/CSS",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: jobit,
+    source_code_link:
+      "https://abbadontrd.github.io/Swisscom-Treue-Paket/",
+  },
+  {
     name: "Swisscom Timeline",
     description:
       "Created a timeline for Swisscom, showcasing the company's history and milestones.",
